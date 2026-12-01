@@ -8,7 +8,7 @@ CubeSat 1U con una cámara multiespectral para observar regiones cafeteras de Co
 
 ## Práctica 5 — Enrutamiento de la PCB-2
 
-Todo está en [`P5_PCB-2/`](P5_PCB-2/), con su propio [README](P5_PCB-2/README.md): proyecto de Altium con las versiones asistida y automática, Gerber y taladrado, reportes del DRC, comparación, cotizaciones e informe. Versión entregada: etiqueta `P5-v1.0`.
+Todo está en [`P5_PCB-2/`](P5_PCB-2/), con su propio [README](P5_PCB-2/README.md): proyecto de Altium con las versiones asistida y automática, Gerber y taladrado, reportes del DRC, comparación, cotizaciones, plano de Draftsman e informe. Versión entregada: etiqueta `P5-v1.1`.
 
 ## Práctica 4 — Diseño electrónico y captura esquemática de la PCB-2
 

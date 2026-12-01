@@ -765,6 +765,23 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
+[Document43]
+DocumentPath=PCB2_Draftsman.PCBDwf
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=BTWXIODO
+
 [ProjectVariant1]
 UniqueId=52543416-2258-478f-bb42-60a38c6a1d7a
 Description=Vuelo
@@ -2118,4 +2135,76 @@ Configuration_Name15=OutputConfigurationParameter15
 Configuration_Item15=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|DrillType=Regular|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=Mechanical16|Polygon=Full|PrintOutIndex=0|Record=PcbPrintLayer|DocumentPath=C:\Users\Public\Documents\Altium\P5_V01_Vasquez_Urrea CubeSat_PCB_2\PCB.PcbDoc
 Configuration_Name16=OutputConfigurationParameter16
 Configuration_Item16=CArc=Full|CFill=Full|Comment=Full|Coordinate=Full|CPad=Full|CRegion=Full|CText=Full|CTrack=Full|CVia=Full|Designator=Full|Dimension=Full|DLayer1=TopLayer|DLayer2=BottomLayer|DrillType=Regular|FArc=Full|FFill=Full|FPad=Full|FRegion=Full|FText=Full|FTrack=Full|FVia=Full|Layer=Mechanical20|Polygon=Full|PrintOutIndex=0|Record=PcbPrintLayer|DocumentPath=C:\Users\Public\Documents\Altium\P5_V01_Vasquez_Urrea CubeSat_PCB_2\PCB.PcbDoc
+
+[Parameter1]
+Name=PCB_TITLE_1
+Value=PCB-2 OBC/ADCS/COM
+
+[Parameter2]
+Name=PCB_TITLE_2
+Value=CubeSat UD34 - Práctica 5
+
+[Parameter3]
+Name=PCB_PART_NUMBER
+Value=PCB-2
+
+[Parameter4]
+Name=PCB_ENGINEER
+Value=J. J. Vásquez Urrutia
+
+[Parameter5]
+Name=PCB_DESIGNER
+Value=J. A. Urrea Franco
+
+[Parameter6]
+Name=PCB_CHECKER
+Value=-
+
+[Parameter7]
+Name=PCB_ENGINEER_DATE
+Value=01/12/2026
+
+[Parameter8]
+Name=PCB_DESIGNER_DATE
+Value=01/12/2026
+
+[Parameter9]
+Name=PCB_CHECKER_DATE
+Value=-
+
+[Parameter10]
+Name=DOC_NO_BOM
+Value=CubeSat_PCB_2_vuelo
+
+[Parameter11]
+Name=DOC_NO_FAB_DWG
+Value=PCB2_Draftsman
+
+[Parameter12]
+Name=DOC_NO_SCH_DWG
+Value=CubeSat_PCB_2_TOP
+
+[Parameter13]
+Name=PCB_DWG_NO
+Value=PCB_manual
+
+[Parameter14]
+Name=CAGE_CODE
+Value=N/A
+
+[Parameter15]
+Name=Address1
+Value=Universidad de Antioquia
+
+[Parameter16]
+Name=Address2
+Value=Diseño de Productos Electrónicos
+
+[Parameter17]
+Name=Address3
+Value=Medellín, Colombia
+
+[Parameter18]
+Name=Address4
+Value=2026-2
 

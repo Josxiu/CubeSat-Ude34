@@ -4,7 +4,7 @@ Diseño de Productos Electrónicos, Universidad de Antioquia, 2026-2.
 
 - **Integrantes:** Juan José Vásquez Urrutia y Jorge Andrés Urrea Franco.
 - **Tarjeta:** PCB-2 OBC/ADCS/COM, 95.89 × 90.17 mm, 4 capas (pila JLC04161H-7628 de JLCPCB, 1.6 mm).
-- **Versión evaluable:** etiqueta `P5-v1.0`. La versión asistida, que es la de fabricación, es `PCB_manual.PcbDoc`.
+- **Versión evaluable:** etiqueta `P5-v1.1`. La versión asistida, que es la de fabricación, es `PCB_manual.PcbDoc`.
 - **Herramienta:** Altium Designer 26.9.
 
 ## Cómo abrir el proyecto
@@ -22,8 +22,8 @@ Las librerías propias y descargadas están en `Librerias/` y el proyecto las en
 
 | Carpeta | Qué hay |
 |---|---|
-| `altium/` | Proyecto nativo: esquemáticos, las dos PCB, `PCB.PcbLib`, `Librerias/`, `OutJob`, `BOM/` y el documento CAM de la revisión de los Gerber |
-| `fabricacion/` | Salidas de la versión asistida: `Gerber/`, `NC Drill/` y `BOM/` (variantes de ingeniería y de vuelo) |
+| `altium/` | Proyecto nativo: esquemáticos, las dos PCB, el plano de Draftsman (`PCB2_Draftsman.PCBDwf`), `PCB.PcbLib`, `Librerias/`, `OutJob`, `BOM/` y el documento CAM de la revisión de los Gerber |
+| `fabricacion/` | Salidas de la versión asistida: `Gerber/`, `NC Drill/`, `BOM/` (variantes de ingeniería y de vuelo) y el plano de Draftsman en PDF (cotas, pila, tabla de taladros y vista de ensamble) |
 | `verificacion/` | Reportes del DRC de las dos versiones |
 | `costos/` | `P5_comparacion_y_cotizaciones.xlsx` (comparación entre versiones, cotización de fabricación para 5, 10, 100 y 1000 tarjetas y costo por tarjeta) y capturas de las cotizaciones de JLCPCB del 30/11/2026 |
 | `informe/` | Informe de la práctica en PDF |
@@ -40,3 +40,4 @@ La justificación de cada una está en la sección 7 del informe.
 ## Historial
 
 - `P5-v1.0`: PCB asistida y automática, salidas de fabricación, DRC, cotización e informe.
+- `P5-v1.1`: se añade el plano de Draftsman (documento editable y PDF) y se actualiza el informe.
