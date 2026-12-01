@@ -1,0 +1,38 @@
+------------------------------------------------------------------------------------------
+Gerber File Extension Report For: PCB_manual.GBR   30/11/2026  9:44:55 p. m.
+------------------------------------------------------------------------------------------
+
+
+------------------------------------------------------------------------------------------
+Layer Extension     Layer Description                      
+------------------------------------------------------------------------------------------
+.GTO                Top Overlay                             
+.GTP                Top Paste                               
+.GTS                Top Solder                              
+.GTL                Top Layer                               
+.GP1                L2                                      
+.G1                 L3                                      
+.GBL                Bottom Layer                            
+.GBS                Bottom Solder                           
+.GBP                Bottom Paste                            
+.GBO                Bottom Overlay                          
+.GM1                Mechanical 1                            
+.GM3                Mechanical 3                            
+.GM5                Top Assembly                            
+.GM7                Mechanical 7                            
+.GM11               Top Designator                          
+.GM12               Bottom Designator                       
+.GM13               Top 3D Body                             
+.GM15               Top Courtyard                           
+.GM16               Top Component Center                    
+.GM20               Bottom Assembly                         
+.GM21               Bottom Courtyard                        
+.GM23               Bottom 3D Body                          
+.GM24               Bottom Component Center                 
+.GKO                Keep-Out Layer                          
+.2                  Dielectric 2                            
+.1                  Dielectric 1                            
+.3                  Dielectric 3                            
+.GML                Multi-Layer                             
+.GM                 Profile                                 
+------------------------------------------------------------------------------------------
